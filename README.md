@@ -16,7 +16,7 @@ Sou estudante de **Ciência da Computação** na **Universidade Federal do Cear�
 
 Tenho experiência em **suporte técnico**, **infraestrutura de redes**, atendimento ao cliente e desenvolvimento de projetos acadêmicos e pessoais.
 
-Atualmente estou focado em **Desenvolvimento Web**, **Programação** e **Banco de Dados**, buscando minha primeira oportunidade como Desenvolvedor.
+Atualmente estou focado em **Desenvolvimento Web**, **Programação** e **Banco de Dados**.
 
 ---
 
