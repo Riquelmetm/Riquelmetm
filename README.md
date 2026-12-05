@@ -13,10 +13,7 @@
 ## 👨‍💻 Sobre mim
 
 Sou estudante de **Ciência da Computação** na **Universidade Federal do Ceará (UFC)** e Técnico em Informática.
-
-Tenho experiência em **suporte técnico**, **infraestrutura de redes**, atendimento ao cliente e desenvolvimento de projetos acadêmicos e pessoais.
-
-Atualmente estou focado em **Desenvolvimento Web**, **Programação** e **Banco de Dados**.
+.
 
 ---
 
